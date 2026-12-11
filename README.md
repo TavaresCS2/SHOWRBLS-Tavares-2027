@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.png" alt="Logotipo SHOWRBLS x Tavares 2027" width="320">
+</p>
+
 # SHOWRBLS x Tavares
 
 **Counter-Strike 2 | Fase de Grupos e Playoffs Online | Grande Final LAN**
