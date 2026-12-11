@@ -191,7 +191,7 @@ Se não houver capacidade para os jogos nestes horários, a Organização terá 
 | Grande Final BO3 (Vencedor MF1 vs Vencedor MF2) | 15:00 |
 | Cerimónia e entrega do troféu | Após o jogo |
 
-A Organização comunicará diretamente aos finalistas a hora obrigatória de chegada, a lista de equipamento, as regras de acesso ao recinto e as horas de chegada dos finalistas. A Grande Final começa às 15:00.
+A Grande Final começa às 15:00. A Organização comunicará diretamente aos finalistas a hora obrigatória de chegada, a lista de equipamento e as regras de acesso ao recinto.
 
 ## Regras de presença e pontualidade
 
