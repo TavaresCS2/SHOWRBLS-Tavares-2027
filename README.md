@@ -34,14 +34,21 @@ Todos os jogos da fase de grupos são BO1 e disputados em Round Robin. Os playof
 
 Quando existirem 17 a 23 equipas, os quatro grupos poderão ter dimensões diferentes. Para comparar segundos classificados de grupos diferentes no cenário de 24 equipas não existe essa diferença: todos os grupos terão quatro equipas. Os critérios completos constam do `RULEBOOK.md`.
 
+## Prizepool
+
+| Prizepool | 1.º lugar | 2.º lugar |
+|---|---|---|
+| **1000 €** | 700 € | 300 € |
+| **700 €** | 500 € | 200 € |
+
+
 ## Inscrições
 
 A inscrição custa **50 € por equipa**. A vaga só fica confirmada depois de a Organização receber os dados completos e o pagamento, e comunicar a aceitação da inscrição.
 
 - Mínimo para a realização: 16 equipas pagas e confirmadas.
 - Máximo: 24 equipas.
-- A taxa de inscrição não constitui, por si só, um prémio monetário garantido.
-- O valor e a distribuição de qualquer prémio serão anunciados separadamente. Até existir anúncio oficial, considera-se que o prémio monetário não está definido.
+- Os prémios estão indicados na secção **Prizepool**.
 
 ## Calendário resumido
 
