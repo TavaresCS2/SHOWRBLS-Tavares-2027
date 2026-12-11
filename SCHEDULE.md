@@ -31,25 +31,25 @@ A Organização poderá realizar jogos em simultâneo em servidores diferentes. 
 
 **Início dos Playoffs — Quartos de Final (Online)**
 
-A proposta de execução utiliza dois servidores para permitir que os quartos de final decorram em paralelo. A disponibilidade de servidores, árbitros e transmissão terá de ser confirmada antes da publicação do calendário definitivo.
+Os quartos de final decorrem em sequência, num único servidor. A disponibilidade de servidores, árbitros e transmissão terá de ser confirmada antes da publicação do calendário definitivo.
 
-| Janela | Jogo | Formato | Hora prevista |
-|---|---|---|---|
-| 1 | Quarto de Final 1 | BO3 | 10:00 |
-| 1 | Quarto de Final 2 | BO3 | 10:00 |
-| 2 | Quarto de Final 3 | BO3 | 14:00 |
-| 2 | Quarto de Final 4 | BO3 | 14:00 |
+| Jogo | Formato | Hora prevista |
+|---|---|---|
+| Quarto de Final 1 | BO3 | 11:00 |
+| Quarto de Final 2 | BO3 | 14:00 |
+| Quarto de Final 3 | BO3 | 17:30 |
+| Quarto de Final 4 | BO3 | 20:30 |
 
 ## Sábado — 9 de janeiro de 2027
 
 **Playoffs — Meias-Finais (Online)**
 
-| Janela | Jogo | Formato | Hora prevista |
-|---|---|---|---|
-| 1 | Meia-Final 1 | BO3 | 18:00 |
-| 1 | Meia-Final 2 | BO3 | 18:00 |
+| Jogo | Formato | Hora prevista |
+|---|---|---|
+| Meia-Final 1 | BO3 | 15:00 |
+| Meia-Final 2 | BO3 | 18:30 |
 
-Se não houver capacidade para jogos simultâneos, a Organização terá de rever as horas ou o calendário antes do início dos playoffs. As meias-finais só começarão depois de concluídos os quartos de final correspondentes e de ser assegurado um período razoável de descanso.
+Se não houver capacidade para os jogos nestes horários, a Organização terá de rever as horas ou o calendário antes do início dos playoffs. As meias-finais só começarão depois de concluídos os quartos de final correspondentes e de ser assegurado um período razoável de descanso.
 
 ## Domingo — 10 de janeiro de 2027
 
