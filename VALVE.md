@@ -14,6 +14,8 @@ Este documento resume as precauções da Organização relativamente às regras 
 - **Local da final:** EXSAD Gaming Lounge, Barcelos, Portugal
 - **Equipas:** mínimo de 16; máximo de 24
 - **Inscrição:** 50 € por equipa
+- **Prizepool:** 1000 € (1.º 700 €, 2.º 300 €) ou 700 € (1.º 500 €, 2.º 200 €), conforme o `RULEBOOK.md`, 14.4
+- **Estatuto na Valve:** não confirmado; até confirmação o evento é tratado como não VRS (Unranked)
 
 ## 2. Elegibilidade VRS
 
@@ -49,15 +51,37 @@ O método de seeding será publicado pela Organização antes do sorteio dos gru
 
 A Organização procurará preservar registos de resultados, demos e informação técnica suficiente para analisar ocorrências e cumprir eventuais obrigações aplicáveis. As equipas deverão cooperar com pedidos legítimos de informação e investigação.
 
-## 7. Recursos oficiais
+## 7. Checklist dos Tournament Operating Requirements
+
+Resumo da Organização com base nos [Tournament Operating Requirements](https://github.com/ValveSoftware/counter-strike_rules_and_regs/blob/main/tournament-operation-requirements.md) da Valve. A versão oficial em vigor prevalece. O evento não tem convites VRS, pelo que se aplica o regime de um torneio de nível 2 sem convites VRS.
+
+| Requisito | Ref. TOR | Estado | Onde |
+|---|---|---|---|
+| Datas e identidade do operador anunciadas | 4.2 | **Pendente**: identificar a entidade organizadora | `README.md` |
+| Anúncio pelo menos 2 semanas antes do evento principal | 4.1 | **Pendente**: publicar até 24 de dezembro de 2026 | canais oficiais |
+| Registo aberto pelo menos 1 semana após o anúncio | 4.3.1 | **Pendente** | canais oficiais |
+| Fases online e LAN indicadas | 4.3.2 | Cumprido | `README.md`, `RULEBOOK.md` 1.1 e 12 |
+| Prizepool e distribuição | 4.3.2 | **Parcial**: falta indicar quando se aplica cada prizepool | `README.md`, `RULEBOOK.md` 14.4 |
+| Outras compensações (alojamento, deslocações) | 4.3.2 | **Pendente**: indicar se existem | a definir |
+| Região de visto | 4.3.2 | Cumprido | `RULEBOOK.md` 12.7 |
+| Critérios de desqualificação publicados | 4.3.2, 5.4 | Cumprido | `RULEBOOK.md` 10, 11, 14.6 |
+| Decisões de desqualificação publicadas quando tomadas | 5.4 | Cumprido | `RULEBOOK.md` 10.7 |
+| Registos de inscrição com data e hora, verificáveis | 4.4 | Cumprido | `RULEBOOK.md` 2.4 |
+| Informação publicada em plataforma com histórico | 4.4 | Cumprido | repositório GitHub |
+| Tratamento igual entre participantes e prémios iguais para posições iguais | 5.2 | Cumprido | `RULEBOOK.md` 14.4 |
+| Conflitos de interesse divulgados | 5.3 | Cumprido; **Pendente** divulgar casos concretos | `RULEBOOK.md` 17.3 |
+| Sem restrição a outros torneios das equipas | 5.1 | Cumprido: o regulamento não impõe restrições | `RULEBOOK.md` |
+
+## 8. Recursos oficiais
 
 A Organização deverá consultar sempre a documentação oficial mais recente, incluindo:
 
+- [Tournament Operating Requirements (GitHub da Valve)](https://github.com/ValveSoftware/counter-strike_rules_and_regs/blob/main/tournament-operation-requirements.md)
 - [Counter-Strike — site oficial](https://www.counter-strike.net/)
 - [Steam Subscriber Agreement](https://store.steampowered.com/subscriber_agreement/)
 
 As regras e requisitos oficiais da Valve prevalecem sobre qualquer resumo deste repositório, na medida em que sejam aplicáveis.
 
-## 8. Aviso final
+## 9. Aviso final
 
 A SHOWRBLS x Tavares é um evento independente. Este documento é um resumo interno de conformidade, não constitui aconselhamento jurídico e não representa qualquer aprovação, parceria ou certificação da Valve. A Organização atualizará este ficheiro caso sejam confirmados requisitos específicos aplicáveis ao evento.

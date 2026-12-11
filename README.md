@@ -32,7 +32,7 @@ O torneio só será realizado se existirem pelo menos 16 equipas com inscrição
 
 Todos os jogos da fase de grupos são BO1 e disputados em Round Robin. Os playoffs terão oito equipas e serão disputados em eliminação simples. Os quartos de final serão BO3 online, a 8 de janeiro de 2027, e as meias-finais BO3 online, a 9 de janeiro de 2027. A Grande Final será BO3 LAN, a 10 de janeiro de 2027.
 
-Quando existirem 17 a 23 equipas, os quatro grupos poderão ter dimensões diferentes. Para comparar segundos classificados de grupos diferentes no cenário de 24 equipas não existe essa diferença: todos os grupos terão quatro equipas. Os critérios completos constam do `RULEBOOK.md`.
+Quando existirem 17 a 23 equipas, os quatro grupos poderão ter dimensões diferentes. No cenário de 24 equipas todos os grupos têm quatro equipas, pelo que os segundos classificados são comparados em igualdade de jogos. Os critérios completos constam do `RULEBOOK.md`.
 
 ## Prizepool
 
@@ -69,7 +69,7 @@ Todos os horários serão publicados em **GMT (UTC+0)**. O calendário detalhado
 
 ## Referência regulamentar
 
-A estrutura de regras competitivas foi preparada tendo como referência pública o regulamento, com adaptações à dimensão, ao formato online e à final LAN deste evento. A SHOWRBLS x Tavares é um torneio independente.
+A estrutura de regras competitivas tem como referência os [Tournament Operating Requirements da Valve](https://github.com/ValveSoftware/counter-strike_rules_and_regs/blob/main/tournament-operation-requirements.md), com adaptações à dimensão, ao formato online e à final LAN deste evento. A SHOWRBLS x Tavares é um torneio independente e, até confirmação formal da Valve, não conta para o VRS. Ver `VALVE.md`.
 
 ## Organização e comunicações
 

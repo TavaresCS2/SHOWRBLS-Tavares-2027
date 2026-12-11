@@ -26,7 +26,7 @@ O presente regulamento estabelece as condições de participação na SHOWRBLS x
 
 2.3. Uma equipa só é considerada confirmada quando: (a) o formulário estiver completo; (b) o pagamento integral tiver sido recebido; e (c) a Organização tiver confirmado a vaga por escrito.
 
-2.4. A capacidade máxima é de 24 equipas. Salvo indicação diferente no formulário, as vagas serão atribuídas pela ordem de conclusão de uma inscrição válida e pagamento recebido. A Administração poderá manter uma lista de suplentes.
+2.4. A capacidade máxima é de 24 equipas. Salvo indicação diferente no formulário, as vagas serão atribuídas pela ordem de conclusão de uma inscrição válida e pagamento recebido. A Organização registará a data e hora de cada inscrição e pagamento e disponibilizará esse registo publicamente, para que a ordem de atribuição possa ser verificada. A Administração poderá manter uma lista de suplentes.
 
 2.5. A Organização comunicará o prazo de pagamento a cada representante. Se o pagamento não for recebido dentro do prazo, a vaga poderá ser atribuída à equipa suplente seguinte.
 
@@ -46,11 +46,11 @@ O presente regulamento estabelece as condições de participação na SHOWRBLS x
 
 3.3. Depois de submetido e confirmado o roster, cada equipa poderá efetuar no máximo **duas (2) alterações de jogador no total**, salvo autorização excecional da Administração por motivo devidamente justificado.
 
-3.4. Até 16 dias antes do início do evento, a equipa poderá solicitar a substituição de qualquer jogador, respeitando o limite de alterações previsto no ponto 3.3.
+3.4. Até 16 dias antes do início do evento (22 de dezembro de 2026), a equipa poderá solicitar a substituição de qualquer jogador, respeitando o limite de alterações previsto no ponto 3.3.
 
-3.5. Entre 15 e 7 dias antes do início do evento, as alterações continuam sujeitas a aprovação e a composição principal («core») da equipa utilizada para efeitos de seed ou elegibilidade deverá manter-se inalterada.
+3.5. Entre 15 e 7 dias antes do início do evento (23 a 31 de dezembro de 2026), as alterações continuam sujeitas a aprovação e a composição principal («core») da equipa utilizada para efeitos de seed ou elegibilidade deverá manter-se inalterada.
 
-3.6. Nos últimos 7 dias antes do início do evento, só serão consideradas substituições de emergência, em circunstâncias excecionais, mediante justificação válida e aprovação expressa da Administração. A substituição não poderá ser utilizada para alterar a identidade competitiva ou o core da equipa.
+3.6. Nos últimos 7 dias antes do início do evento (a partir de 31 de dezembro de 2026), só serão consideradas substituições de emergência, em circunstâncias excecionais, mediante justificação válida e aprovação expressa da Administração. A substituição não poderá ser utilizada para alterar a identidade competitiva ou o core da equipa.
 
 3.7. Depois de a equipa iniciar a sua participação, qualquer substituição dependerá de circunstâncias excecionais e de aprovação expressa. Não existe direito automático a substituir jogadores durante a competição.
 
@@ -156,7 +156,7 @@ O mapa restante será o decisivo. A knife round será utilizada para determinar 
 
 ## 7. Desistências, substituições e reestruturação
 
-7.1. Uma equipa poderá desistir sem sanção competitiva se comunicar a decisão mais de 15 dias antes do início do Torneio. A política de reembolso continua a ser a prevista na Secção 14.
+7.1. Uma equipa poderá desistir sem sanção competitiva se comunicar a decisão mais de 15 dias antes do início do Torneio (até 22 de dezembro de 2026). A política de reembolso continua a ser a prevista na Secção 14.
 
 7.2. A partir dos 15 dias anteriores ao início do evento, a desistência sem motivo genuíno e comprovável poderá resultar em FF, perda da taxa de inscrição e exclusão de futuras competições organizadas pela mesma entidade por um período até seis meses, após avaliação da gravidade e das circunstâncias.
 
@@ -203,7 +203,7 @@ O mapa restante será o decisivo. A knife round será utilizada para determinar 
 
 10.6. A Administração poderá solicitar demos, capturas de ecrã, gravações, logs ou outras provas razoáveis para investigar suspeitas de infração. As equipas deverão cooperar com a investigação.
 
-10.7. Qualquer sanção deverá ser comunicada ao representante da equipa, com indicação da regra violada e, quando possível, dos fundamentos da decisão.
+10.7. Qualquer sanção deverá ser comunicada ao representante da equipa, com indicação da regra violada e, quando possível, dos fundamentos da decisão. As desqualificações são publicadas pela Organização nos seus canais oficiais quando forem decididas, com a regra violada.
 
 ## 11. Elegibilidade disciplinar e sanções externas
 
@@ -229,7 +229,7 @@ O mapa restante será o decisivo. A knife round será utilizada para determinar 
 
 12.6. Todos os participantes deverão tratar com cuidado os computadores, monitores, periféricos, mobiliário e instalações. Danos intencionais ou resultantes de negligência poderão originar sanções competitivas e responsabilidade pelos custos de reparação ou substituição, nos termos da lei aplicável.
 
-12.7. As regras de acesso, segurança, acompanhantes, alimentação, gravação e conduta no recinto serão comunicadas pela Organização e pelo espaço. Os participantes deverão respeitar as instruções legítimas do pessoal do recinto.
+12.7. Para efeitos de vistos, a região do evento é Portugal (espaço Schengen). Cada equipa é responsável por obter os vistos e documentos de viagem necessários e por informar a Organização com antecedência. As regras de acesso, segurança, acompanhantes, alimentação, gravação e conduta no recinto serão comunicadas pela Organização e pelo espaço. Os participantes deverão respeitar as instruções legítimas do pessoal do recinto.
 
 ## 13. Transmissão, imagem e conteúdos
 
@@ -282,6 +282,8 @@ O pagamento poderá depender da entrega de dados fiscais ou documentos legalment
 
 ## 17. Nota de independência e conformidade
 
-17.1. A SHOWRBLS x Tavares é um evento independente assim como todos os membros de staff que dele fazem parte, que não representam qualquer organização na realização do mesmo. Esta competição segue as regras do TOR, mas isso não significa que será VRS sem a confirmação da HLTV.
+17.1. A SHOWRBLS x Tavares é um evento independente, e os membros do staff não representam qualquer organização na realização do mesmo. Esta competição segue os Tournament Operating Requirements da Valve, mas isso não significa que será VRS sem confirmação formal e específica da Valve. Qualquer reconhecimento por terceiros, como a HLTV, é independente e não substitui essa confirmação.
 
 17.2. Qualquer referência à Valve ou ao VRS é meramente informativa, salvo confirmação formal e específica da elegibilidade do evento. Consultar também `VALVE.md`.
+
+17.3. A Organização divulgará publicamente, antes do início das inscrições, qualquer relação comercial ou de propriedade entre a Organização ou o seu staff e uma equipa participante. Os membros do staff com essa relação não participarão em decisões que envolvam essa equipa.
