@@ -32,7 +32,7 @@ O presente regulamento estabelece as condições de participação na SHOWRBLS x
 
 2.6. O Torneio apenas se realizará com pelo menos 16 equipas confirmadas. Se esse número não for atingido até ao fecho das inscrições, todas as taxas recebidas serão devolvidas na totalidade.
 
-2.7. A taxa de inscrição não define automaticamente o prémio monetário. O prémio, se existir, será divulgado num anúncio oficial separado, incluindo o montante, a moeda, a distribuição e as condições de pagamento. Não deverá ser presumido qualquer prémio que não tenha sido anunciado.
+2.7. A taxa de inscrição não define automaticamente o prémio monetário. O prizepool, em euros, e a sua distribuição pelo 1.º e 2.º lugares constam do `README.md` e do ponto 14.4. Não deverá ser presumido qualquer outro prémio que não tenha sido publicado.
 
 2.8. O representante da equipa é responsável por transmitir atempadamente todas as comunicações oficiais aos jogadores e staff inscritos.
 
@@ -249,7 +249,14 @@ O mapa restante será o decisivo. A knife round será utilizada para determinar 
 
 14.3. Se a Organização cancelar o evento depois de as inscrições terem sido confirmadas, comunicará o procedimento e o prazo de reembolso.
 
-14.4. O prémio monetário e a sua distribuição só serão vinculativos após publicação de anúncio oficial. O pagamento poderá depender da entrega de dados fiscais ou documentos legalmente necessários.
+14.4. O prizepool e a sua distribuição são os seguintes:
+
+| Prizepool | 1.º lugar | 2.º lugar |
+|---|---|---|
+| **1000 €** | 700 € | 300 € |
+| **700 €** | 500 € | 200 € |
+
+O pagamento poderá depender da entrega de dados fiscais ou documentos legalmente necessários.
 
 14.5. Os beneficiários são responsáveis pelas obrigações fiscais que lhes sejam aplicáveis. A Organização poderá solicitar fatura, recibo ou documentação necessária antes de efetuar qualquer pagamento.
 
