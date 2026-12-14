@@ -14,7 +14,7 @@ Este documento resume as precauções da Organização relativamente às regras 
 - **Local da final:** EXSAD Gaming Lounge, Barcelos, Portugal
 - **Equipas:** mínimo de 16; máximo de 24
 - **Inscrição:** 50 € por equipa
-- **Prizepool:** 1000 € (1.º 700 €, 2.º 300 €) ou 700 € (1.º 500 €, 2.º 200 €), conforme o `RULEBOOK.md`, 14.4
+- **Prizepool:** 1000 € com 24 equipas (1.º 700 €, 2.º 300 €) e 700 € com 16 equipas (1.º 500 €, 2.º 200 €), conforme o `RULEBOOK.md`, 14.4
 - **Estatuto na Valve:** não confirmado; até confirmação o evento é tratado como não VRS (Unranked)
 
 ## 2. Elegibilidade VRS
@@ -63,15 +63,15 @@ Resumo da Organização com base nos [Tournament Operating Requirements](https:/
 | Anúncio pelo menos 2 semanas antes do evento principal | 4.1 | Cumprido: anunciado a 11 de dezembro de 2026, 27 dias antes de 7 de janeiro | [anúncio](https://x.com/RebelsGaming/status/2131358842814378455) |
 | Registo aberto pelo menos 1 semana após o anúncio | 4.3.1 | Cumprido: inscrições abertas após o anúncio e encerradas a 5 de janeiro de 2027, às 00:00 (GMT), 25 dias depois | [anúncio](https://x.com/RebelsGaming/status/2131358842814378455) |
 | Fases online e LAN indicadas | 4.3.2 | Cumprido | `README.md`, `RULEBOOK.md` 1.1 e 12 |
-| Prizepool e distribuição | 4.3.2 | **Parcial**: falta indicar quando se aplica cada prizepool | `README.md`, `RULEBOOK.md` 14.4 |
-| Outras compensações (alojamento, deslocações) | 4.3.2 | **Pendente**: indicar se existem | a definir |
-| Região de visto | 4.3.2 | Cumprido | `RULEBOOK.md` 12.7 |
+| Prizepool e distribuição | 4.3.2 | Cumprido para 16 e 24 equipas; **Pendente** definir o prizepool com 17 a 23 equipas | `README.md`, `RULEBOOK.md` 14.4 |
+| Outras compensações (alojamento, deslocações) | 4.3.2 | Cumprido: alojamento e deslocações são pagos pelas equipas, incluindo na Grande Final | `README.md`, `RULEBOOK.md` 12.7 |
+| Região de visto | 4.3.2 | Cumprido | `RULEBOOK.md` 12.8 |
 | Critérios de desqualificação publicados | 4.3.2, 5.4 | Cumprido | `RULEBOOK.md` 10, 11, 14.6 |
 | Decisões de desqualificação publicadas quando tomadas | 5.4 | Cumprido | `RULEBOOK.md` 10.7 |
 | Registos de inscrição com data e hora, verificáveis | 4.4 | Cumprido | `RULEBOOK.md` 2.4 |
 | Informação publicada em plataforma com histórico | 4.4 | Cumprido | repositório GitHub |
 | Tratamento igual entre participantes e prémios iguais para posições iguais | 5.2 | Cumprido | `RULEBOOK.md` 14.4 |
-| Conflitos de interesse divulgados | 5.3 | Cumprido; **Pendente** divulgar casos concretos | `RULEBOOK.md` 17.3 |
+| Conflitos de interesse divulgados | 5.3 | Cumprido: a Organização declara que não existem | `RULEBOOK.md` 17.3 |
 | Sem restrição a outros torneios das equipas | 5.1 | Cumprido: o regulamento não impõe restrições | `RULEBOOK.md` |
 
 ## 8. Recursos oficiais

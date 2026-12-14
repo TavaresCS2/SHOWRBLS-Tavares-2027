@@ -229,7 +229,9 @@ O mapa restante será o decisivo. A knife round será utilizada para determinar 
 
 12.6. Todos os participantes deverão tratar com cuidado os computadores, monitores, periféricos, mobiliário e instalações. Danos intencionais ou resultantes de negligência poderão originar sanções competitivas e responsabilidade pelos custos de reparação ou substituição, nos termos da lei aplicável.
 
-12.7. Para efeitos de vistos, a região do evento é Portugal (espaço Schengen). Cada equipa é responsável por obter os vistos e documentos de viagem necessários e por informar a Organização com antecedência. As regras de acesso, segurança, acompanhantes, alimentação, gravação e conduta no recinto serão comunicadas pela Organização e pelo espaço. Os participantes deverão respeitar as instruções legítimas do pessoal do recinto.
+12.7. O alojamento e as deslocações dos finalistas, no dia da Grande Final ou em qualquer outro, são pagos pelas próprias equipas. A Organização não os comparticipa.
+
+12.8. Para efeitos de vistos, a região do evento é Portugal (espaço Schengen). Cada equipa é responsável por obter os vistos e documentos de viagem necessários e por informar a Organização com antecedência. As regras de acesso, segurança, acompanhantes, alimentação, gravação e conduta no recinto serão comunicadas pela Organização e pelo espaço. Os participantes deverão respeitar as instruções legítimas do pessoal do recinto.
 
 ## 13. Transmissão, imagem e conteúdos
 
@@ -251,10 +253,12 @@ O mapa restante será o decisivo. A knife round será utilizada para determinar 
 
 14.4. O prizepool e a sua distribuição são os seguintes:
 
-| Prizepool | 1.º lugar | 2.º lugar |
-|---|---|---|
-| **1000 €** | 700 € | 300 € |
-| **700 €** | 500 € | 200 € |
+| Equipas | Prizepool | 1.º lugar | 2.º lugar |
+|---|---|---|---|
+| 24 equipas | **1000 €** | 700 € | 300 € |
+| 16 equipas | **700 €** | 500 € | 200 € |
+
+Com 17 a 23 equipas, o prizepool será comunicado pela Organização antes do sorteio dos grupos.
 
 O pagamento poderá depender da entrega de dados fiscais ou documentos legalmente necessários.
 
@@ -286,4 +290,4 @@ O pagamento poderá depender da entrega de dados fiscais ou documentos legalment
 
 17.2. Qualquer referência à Valve ou ao VRS é meramente informativa, salvo confirmação formal e específica da elegibilidade do evento. Consultar também `VALVE.md`.
 
-17.3. A Organização divulgará publicamente, antes do início das inscrições, qualquer relação comercial ou de propriedade entre a Organização ou o seu staff e uma equipa participante. Os membros do staff com essa relação não participarão em decisões que envolvam essa equipa.
+17.3. À data da publicação deste regulamento, a Organização declara que não existem conflitos de interesse. A Organização divulgará publicamente, antes do início das inscrições, qualquer relação comercial ou de propriedade entre a Organização ou o seu staff e uma equipa participante. Os membros do staff com essa relação não participarão em decisões que envolvam essa equipa.

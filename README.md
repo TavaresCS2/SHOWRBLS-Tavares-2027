@@ -36,10 +36,14 @@ Quando existirem 17 a 23 equipas, os quatro grupos poderão ter dimensões difer
 
 ## Prizepool
 
-| Prizepool | 1.º lugar | 2.º lugar |
-|---|---|---|
-| **1000 €** | 700 € | 300 € |
-| **700 €** | 500 € | 200 € |
+| Equipas | Prizepool | 1.º lugar | 2.º lugar |
+|---|---|---|---|
+| 24 equipas | **1000 €** | 700 € | 300 € |
+| 16 equipas | **700 €** | 500 € | 200 € |
+
+Com 17 a 23 equipas, o prizepool será comunicado pela Organização antes do sorteio dos grupos.
+
+**Alojamento e deslocações:** são pagos pelas equipas participantes, incluindo na Grande Final.
 
 
 ## Inscrições
