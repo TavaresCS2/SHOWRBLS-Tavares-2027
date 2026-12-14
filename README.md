@@ -19,7 +19,7 @@
 
 ## Apresentação
 
-SHOWRBLS x Tavares é uma competição de Counter-Strike 2 organizada de forma independente. A fase de grupos e os playoffs decorrem online; a competição termina com uma Grande Final presencial na EXSAD Gaming Lounge, em Barcelos.
+SHOWRBLS x Tavares é a primeira competição de Counter-Strike 2 organizada em conjunto pelos RBLS (Rebels Gaming) e pelo Tavares, para a cena ibérica amateur, de forma independente. A fase de grupos e os playoffs decorrem online; a competição termina com uma Grande Final presencial na EXSAD Gaming Lounge, em Barcelos.
 
 O torneio só será realizado se existirem pelo menos 16 equipas com inscrição validada e pagamento confirmado até ao encerramento das inscrições, a **5 de janeiro de 2027, às 00:00 (GMT)**. A capacidade máxima é de 24 equipas. Se o mínimo não for atingido, a Organização cancelará o evento e devolverá integralmente as taxas de inscrição recebidas.
 

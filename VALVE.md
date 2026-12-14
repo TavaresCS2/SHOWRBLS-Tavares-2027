@@ -59,7 +59,7 @@ Resumo da Organização com base nos [Tournament Operating Requirements](https:/
 
 | Requisito | Ref. TOR | Estado | Onde |
 |---|---|---|---|
-| Datas e identidade do operador anunciadas | 4.2 | Cumprido: anúncio publicado por @RebelsGaming | [anúncio](https://x.com/RebelsGaming/status/2131358842814378455) |
+| Datas e identidade do operador anunciadas | 4.2 | Cumprido: organizado pelos RBLS (Rebels Gaming) e pelo Tavares, anúncio publicado por @RebelsGaming | [anúncio](https://x.com/RebelsGaming/status/2131358842814378455) |
 | Anúncio pelo menos 2 semanas antes do evento principal | 4.1 | Cumprido: anunciado a 11 de dezembro de 2026, 27 dias antes de 7 de janeiro | [anúncio](https://x.com/RebelsGaming/status/2131358842814378455) |
 | Registo aberto pelo menos 1 semana após o anúncio | 4.3.1 | Cumprido: inscrições abertas após o anúncio e encerradas a 5 de janeiro de 2027, às 00:00 (GMT), 25 dias depois | [anúncio](https://x.com/RebelsGaming/status/2131358842814378455) |
 | Fases online e LAN indicadas | 4.3.2 | Cumprido | `README.md`, `RULEBOOK.md` 1.1 e 12 |
