@@ -74,6 +74,6 @@ A estrutura de regras competitivas tem como referência os [Tournament Operating
 
 ## Organização e comunicações
 
-A Organização publicará os formulários, os dados de pagamento, os contactos oficiais, os grupos, os servidores e as atualizações nos seus canais oficiais. O representante indicado na inscrição será o contacto principal de cada equipa.
+O anúncio oficial do torneio foi publicado no [X da Rebels Gaming](https://x.com/RebelsGaming/status/2131358842814378455). A Organização publicará os formulários, os dados de pagamento, os contactos oficiais, os grupos, os servidores e as atualizações nos seus canais oficiais. O representante indicado na inscrição será o contacto principal de cada equipa.
 
 Qualquer alteração relevante ao regulamento ou ao calendário será comunicada às equipas. A versão mais recente publicada será a aplicável, sem prejuízo de alterações que não possam ser aplicadas retroativamente de forma injusta.

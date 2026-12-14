@@ -53,13 +53,15 @@ A Organização procurará preservar registos de resultados, demos e informaçã
 
 ## 7. Checklist dos Tournament Operating Requirements
 
+Anúncio oficial: [publicação de @RebelsGaming no X](https://x.com/RebelsGaming/status/2131358842814378455), de 11 de dezembro de 2026 (12:02 GMT), 27 dias antes do início do evento e 25 dias antes do encerramento das inscrições.
+
 Resumo da Organização com base nos [Tournament Operating Requirements](https://github.com/ValveSoftware/counter-strike_rules_and_regs/blob/main/tournament-operation-requirements.md) da Valve. A versão oficial em vigor prevalece. O evento não tem convites VRS, pelo que se aplica o regime de um torneio de nível 2 sem convites VRS.
 
 | Requisito | Ref. TOR | Estado | Onde |
 |---|---|---|---|
-| Datas e identidade do operador anunciadas | 4.2 | **Pendente**: identificar a entidade organizadora | `README.md` |
-| Anúncio pelo menos 2 semanas antes do evento principal | 4.1 | **Pendente**: publicar até 24 de dezembro de 2026 | canais oficiais |
-| Registo aberto pelo menos 1 semana após o anúncio | 4.3.1 | **Pendente**: as inscrições encerram a 5 de janeiro de 2027, às 00:00 (GMT) | canais oficiais |
+| Datas e identidade do operador anunciadas | 4.2 | Cumprido: anúncio publicado por @RebelsGaming | [anúncio](https://x.com/RebelsGaming/status/2131358842814378455) |
+| Anúncio pelo menos 2 semanas antes do evento principal | 4.1 | Cumprido: anunciado a 11 de dezembro de 2026, 27 dias antes de 7 de janeiro | [anúncio](https://x.com/RebelsGaming/status/2131358842814378455) |
+| Registo aberto pelo menos 1 semana após o anúncio | 4.3.1 | Cumprido: inscrições abertas após o anúncio e encerradas a 5 de janeiro de 2027, às 00:00 (GMT), 25 dias depois | [anúncio](https://x.com/RebelsGaming/status/2131358842814378455) |
 | Fases online e LAN indicadas | 4.3.2 | Cumprido | `README.md`, `RULEBOOK.md` 1.1 e 12 |
 | Prizepool e distribuição | 4.3.2 | **Parcial**: falta indicar quando se aplica cada prizepool | `README.md`, `RULEBOOK.md` 14.4 |
 | Outras compensações (alojamento, deslocações) | 4.3.2 | **Pendente**: indicar se existem | a definir |
