@@ -21,7 +21,7 @@
 
 SHOWRBLS x Tavares é uma competição de Counter-Strike 2 organizada de forma independente. A fase de grupos e os playoffs decorrem online; a competição termina com uma Grande Final presencial na EXSAD Gaming Lounge, em Barcelos.
 
-O torneio só será realizado se existirem pelo menos 16 equipas com inscrição validada e pagamento confirmado até ao prazo anunciado. A capacidade máxima é de 24 equipas. Se o mínimo não for atingido, a Organização cancelará o evento e devolverá integralmente as taxas de inscrição recebidas.
+O torneio só será realizado se existirem pelo menos 16 equipas com inscrição validada e pagamento confirmado até ao encerramento das inscrições, a **5 de janeiro de 2027, às 00:00 (GMT)**. A capacidade máxima é de 24 equipas. Se o mínimo não for atingido, a Organização cancelará o evento e devolverá integralmente as taxas de inscrição recebidas.
 
 ## Formato
 
@@ -46,6 +46,7 @@ Quando existirem 17 a 23 equipas, os quatro grupos poderão ter dimensões difer
 
 A inscrição custa **50 € por equipa**. A vaga só fica confirmada depois de a Organização receber os dados completos e o pagamento, e comunicar a aceitação da inscrição.
 
+- **Encerramento das inscrições:** 5 de janeiro de 2027, às 00:00 (GMT).
 - Mínimo para a realização: 16 equipas pagas e confirmadas.
 - Máximo: 24 equipas.
 - Os prémios estão indicados na secção **Prizepool**.
@@ -64,7 +65,7 @@ Todos os horários serão publicados em **GMT (UTC+0)**. O calendário detalhado
 ## Documentos
 
 - [`RULEBOOK.md`](RULEBOOK.md) — regulamento oficial.
-- [`SCHEDULE.md`](SCHEDULE.md) — calendário e horários.
+- [`SCHEDULE.md`](SCHEDULE.md) — calendário e horários ([folha de cálculo](https://docs.google.com/spreadsheets/d/1edpLTM_W4ltqpvb7DBuek7GHZjlu8oqC/edit?usp=drivesdk)).
 - [`VALVE.md`](VALVE.md) — nota de conformidade e considerações relativas à Valve/VRS.
 
 ## Referência regulamentar

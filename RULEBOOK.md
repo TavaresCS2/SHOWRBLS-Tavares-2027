@@ -10,7 +10,7 @@ O presente regulamento estabelece as condições de participação na SHOWRBLS x
 
 1.2. A fase de grupos decorre no dia 7 de janeiro de 2027. Os playoffs começam a 8 de janeiro de 2027 com os quartos de final, online. As meias-finais decorrem online a 9 de janeiro de 2027. A Grande Final LAN realiza-se a 10 de janeiro de 2027 na EXSAD Gaming Lounge, Barcelos, Portugal.
 
-1.3. O Torneio terá um mínimo de 16 e um máximo de 24 equipas confirmadas. Se o mínimo não for atingido até ao prazo de encerramento das inscrições, a Organização cancelará o evento e reembolsará integralmente as taxas recebidas.
+1.3. O Torneio terá um mínimo de 16 e um máximo de 24 equipas confirmadas. Se o mínimo não for atingido até ao encerramento das inscrições, a 5 de janeiro de 2027, às 00:00 (GMT), a Organização cancelará o evento e reembolsará integralmente as taxas recebidas.
 
 1.4. Os horários oficiais seguem a hora de Portugal continental (GMT (UTC+0) nas datas do evento). A Organização identificará expressamente qualquer horário apresentado noutro fuso horário.
 
@@ -30,7 +30,7 @@ O presente regulamento estabelece as condições de participação na SHOWRBLS x
 
 2.5. A Organização comunicará o prazo de pagamento a cada representante. Se o pagamento não for recebido dentro do prazo, a vaga poderá ser atribuída à equipa suplente seguinte.
 
-2.6. O Torneio apenas se realizará com pelo menos 16 equipas confirmadas. Se esse número não for atingido até ao fecho das inscrições, todas as taxas recebidas serão devolvidas na totalidade.
+2.6. As inscrições encerram a 5 de janeiro de 2027, às 00:00 (GMT). O Torneio apenas se realizará com pelo menos 16 equipas confirmadas. Se esse número não for atingido até ao encerramento das inscrições, todas as taxas recebidas serão devolvidas na totalidade.
 
 2.7. A taxa de inscrição não define automaticamente o prémio monetário. O prizepool, em euros, e a sua distribuição pelo 1.º e 2.º lugares constam do `README.md` e do ponto 14.4. Não deverá ser presumido qualquer outro prémio que não tenha sido publicado.
 

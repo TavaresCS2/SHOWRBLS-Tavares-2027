@@ -59,7 +59,7 @@ Resumo da Organização com base nos [Tournament Operating Requirements](https:/
 |---|---|---|---|
 | Datas e identidade do operador anunciadas | 4.2 | **Pendente**: identificar a entidade organizadora | `README.md` |
 | Anúncio pelo menos 2 semanas antes do evento principal | 4.1 | **Pendente**: publicar até 24 de dezembro de 2026 | canais oficiais |
-| Registo aberto pelo menos 1 semana após o anúncio | 4.3.1 | **Pendente** | canais oficiais |
+| Registo aberto pelo menos 1 semana após o anúncio | 4.3.1 | **Pendente**: as inscrições encerram a 5 de janeiro de 2027, às 00:00 (GMT) | canais oficiais |
 | Fases online e LAN indicadas | 4.3.2 | Cumprido | `README.md`, `RULEBOOK.md` 1.1 e 12 |
 | Prizepool e distribuição | 4.3.2 | **Parcial**: falta indicar quando se aplica cada prizepool | `README.md`, `RULEBOOK.md` 14.4 |
 | Outras compensações (alojamento, deslocações) | 4.3.2 | **Pendente**: indicar se existem | a definir |

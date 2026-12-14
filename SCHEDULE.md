@@ -2,7 +2,11 @@
 
 **Fuso horário: GMT (UTC+0) — Portugal continental nas datas do evento**
 
-O calendário abaixo é uma estrutura operacional proposta. Os horários definitivos, os emparelhamentos e os servidores serão publicados após o fecho das inscrições e o sorteio dos grupos.
+**Folha de cálculo do calendário:** [SCHEDULE — SHOWRBLS x Tavares (Google Sheets)](https://docs.google.com/spreadsheets/d/1edpLTM_W4ltqpvb7DBuek7GHZjlu8oqC/edit?usp=drivesdk)
+
+**Encerramento das inscrições:** 5 de janeiro de 2027, às 00:00 (GMT).
+
+O calendário abaixo é uma estrutura operacional proposta. Os horários definitivos, os emparelhamentos e os servidores serão publicados após o encerramento das inscrições (5 de janeiro de 2027, às 00:00 (GMT)) e o sorteio dos grupos.
 
 ## Resumo
 
