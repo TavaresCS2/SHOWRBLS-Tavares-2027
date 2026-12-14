@@ -74,7 +74,7 @@ Todos os horários serão publicados em **GMT (UTC+0)**. O calendário detalhado
 
 ## Referência regulamentar
 
-A estrutura de regras competitivas tem como referência os [Tournament Operating Requirements da Valve](https://github.com/ValveSoftware/counter-strike_rules_and_regs/blob/main/tournament-operation-requirements.md), com adaptações à dimensão, ao formato online e à final LAN deste evento. A SHOWRBLS x Tavares é um torneio independente e, até confirmação formal da Valve, não conta para o VRS. Ver `VALVE.md`.
+A estrutura de regras competitivas tem como referência os [Tournament Operating Requirements da Valve](https://github.com/ValveSoftware/counter-strike_rules_and_regs/blob/main/tournament-operation-requirements.md), com adaptações à dimensão, ao formato online e à final LAN deste evento. A SHOWRBLS x Tavares é um torneio independente e, até confirmação formal da Valve e da HLTV, não conta para o VRS. Ver `VALVE.md`.
 
 ## Organização e comunicações
 

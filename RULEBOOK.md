@@ -286,8 +286,8 @@ O pagamento poderá depender da entrega de dados fiscais ou documentos legalment
 
 ## 17. Nota de independência e conformidade
 
-17.1. A SHOWRBLS x Tavares é um evento independente, e os membros do staff não representam qualquer organização na realização do mesmo. Esta competição segue os Tournament Operating Requirements da Valve, mas isso não significa que será VRS sem confirmação formal e específica da Valve. Qualquer reconhecimento por terceiros, como a HLTV, é independente e não substitui essa confirmação.
+17.1. A SHOWRBLS x Tavares é um evento independente, e os membros do staff não representam qualquer organização na realização do mesmo. Esta competição segue os Tournament Operating Requirements da Valve, mas isso não significa que será VRS até haver confirmação formal da Valve e da HLTV.
 
-17.2. Qualquer referência à Valve ou ao VRS é meramente informativa, salvo confirmação formal e específica da elegibilidade do evento. Consultar também `VALVE.md`.
+17.2. Qualquer referência à Valve ou ao VRS é meramente informativa, salvo confirmação formal e específica da elegibilidade do evento pela Valve e pela HLTV. Consultar também `VALVE.md`.
 
 17.3. À data da publicação deste regulamento, a Organização declara que não existem conflitos de interesse. A Organização divulgará publicamente, antes do início das inscrições, qualquer relação comercial ou de propriedade entre a Organização ou o seu staff e uma equipa participante. Os membros do staff com essa relação não participarão em decisões que envolvam essa equipa.
