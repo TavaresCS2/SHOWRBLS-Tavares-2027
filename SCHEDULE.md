@@ -14,7 +14,7 @@ O calendário abaixo é uma estrutura operacional proposta. Os horários definit
 |---|---|---|---|
 | Quinta-feira, 7 de janeiro | Fase de Grupos (19:15, 20:30 e 21:45) | Round Robin BO1 | Online |
 | Sexta-feira, 8 de janeiro | Início dos Playoffs — Quartos de Final (19:30 e 22:45) | BO3 | Online |
-| Sábado, 9 de janeiro | Meias-Finais (15:00, 18:30) | BO3 | Online |
+| Sábado, 9 de janeiro | Meias-Finais (16:00 e 19:00) | BO3 | Online |
 | Domingo, 10 de janeiro | Grande Final (15:00) | BO3 | EXSAD Gaming Lounge, Barcelos, Portugal |
 
 ## Quinta-feira — 7 de janeiro de 2027
@@ -148,8 +148,8 @@ Com 24 equipas, os seeds 1 a 6 são os vencedores de grupo, ordenados pela fase 
 
 | Jogo | Equipas | Formato | Hora prevista |
 |---|---|---|---|
-| Meia-Final 1 | Vencedor QF1 vs Vencedor QF2 | BO3 | 15:00 |
-| Meia-Final 2 | Vencedor QF3 vs Vencedor QF4 | BO3 | 18:30 |
+| Meia-Final 1 | Vencedor QF1 vs Vencedor QF2 | BO3 | 16:00 |
+| Meia-Final 2 | Vencedor QF3 vs Vencedor QF4 | BO3 | 19:00 |
 
 Se não houver capacidade para os jogos nestes horários, a Organização terá de rever as horas ou o calendário antes do início dos playoffs. As meias-finais só começarão depois de concluídos os quartos de final correspondentes e de ser assegurado um período razoável de descanso.
 
