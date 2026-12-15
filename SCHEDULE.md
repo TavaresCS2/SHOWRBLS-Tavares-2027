@@ -6,7 +6,7 @@
 
 **Encerramento das inscrições:** 5 de janeiro de 2027, às 00:00 (GMT).
 
-O calendário abaixo é uma estrutura operacional proposta. Os horários definitivos, os emparelhamentos e os servidores serão publicados após o encerramento das inscrições (5 de janeiro de 2027, às 00:00 (GMT)) e o sorteio dos grupos.
+O calendário abaixo é uma estrutura operacional proposta. Os horários definitivos, os emparelhamentos e as salas FACEIT serão publicados após o encerramento das inscrições (5 de janeiro de 2027, às 00:00 (GMT)) e o sorteio dos grupos.
 
 ## Resumo
 
@@ -22,116 +22,116 @@ O calendário abaixo é uma estrutura operacional proposta. Os horários definit
 **Fase de Grupos (Online)**
 
 - 17:00 — Abertura do check-in e confirmação de disponibilidade.
-- 17:30 — Verificação de servidores e briefing de capitães.
+- 17:30 — Verificação das contas FACEIT e briefing de capitães.
 - 18:00 — Início previsto dos primeiros jogos.
 - 19:15 e 20:30 — 2.ª e 3.ª rondas.
 - Após a conclusão — Validação dos resultados, resolução de empates e publicação da classificação final e das oito equipas apuradas (16 ou 24 equipas inscritas).
 
-Horas dos jogos BO1: 18:00 (1.ª ronda), 19:15 (2.ª ronda) e 20:30 (3.ª ronda). Todos os jogos de cada ronda decorrem em simultâneo, em servidores diferentes. A fase de grupos termina por volta das 21:45.
+Horas dos jogos BO1: 18:00 (1.ª ronda), 19:15 (2.ª ronda) e 20:30 (3.ª ronda). Todos os jogos de cada ronda decorrem em simultâneo, em salas FACEIT diferentes. A fase de grupos termina por volta das 21:45.
 
-### Fase de Grupos — 16 equipas (4 grupos de 4, 8 servidores)
+### Fase de Grupos — 16 equipas (4 grupos de 4, 8 salas FACEIT)
 
-Com 16 equipas, os grupos A a D têm quatro equipas cada e jogam em Round Robin BO1. Passam os dois primeiros de cada grupo. A1, A2… são posições provisórias no grupo, a substituir após o sorteio. Cada ronda tem 8 jogos em simultâneo.
-
-**1.ª ronda — 18:00**
-
-| Jogo | Equipa A | Equipa B | Formato | Servidor |
-|---|---|---|---|---|
-| Grupo A | A1 | A4 | BO1 | FEED A |
-| Grupo A | A2 | A3 | BO1 | FEED B |
-| Grupo B | B1 | B4 | BO1 | FEED C |
-| Grupo B | B2 | B3 | BO1 | FEED D |
-| Grupo C | C1 | C4 | BO1 | FEED E |
-| Grupo C | C2 | C3 | BO1 | FEED F |
-| Grupo D | D1 | D4 | BO1 | FEED G |
-| Grupo D | D2 | D3 | BO1 | FEED H |
-
-**2.ª ronda — 19:15**
-
-| Jogo | Equipa A | Equipa B | Formato | Servidor |
-|---|---|---|---|---|
-| Grupo A | A1 | A3 | BO1 | FEED A |
-| Grupo A | A4 | A2 | BO1 | FEED B |
-| Grupo B | B1 | B3 | BO1 | FEED C |
-| Grupo B | B4 | B2 | BO1 | FEED D |
-| Grupo C | C1 | C3 | BO1 | FEED E |
-| Grupo C | C4 | C2 | BO1 | FEED F |
-| Grupo D | D1 | D3 | BO1 | FEED G |
-| Grupo D | D4 | D2 | BO1 | FEED H |
-
-**3.ª ronda — 20:30**
-
-| Jogo | Equipa A | Equipa B | Formato | Servidor |
-|---|---|---|---|---|
-| Grupo A | A1 | A2 | BO1 | FEED A |
-| Grupo A | A3 | A4 | BO1 | FEED B |
-| Grupo B | B1 | B2 | BO1 | FEED C |
-| Grupo B | B3 | B4 | BO1 | FEED D |
-| Grupo C | C1 | C2 | BO1 | FEED E |
-| Grupo C | C3 | C4 | BO1 | FEED F |
-| Grupo D | D1 | D2 | BO1 | FEED G |
-| Grupo D | D3 | D4 | BO1 | FEED H |
-
-### Fase de Grupos — 24 equipas (6 grupos de 4, 12 servidores)
-
-Com 24 equipas, os grupos A a F têm quatro equipas cada. Passam os seis vencedores de grupo e os dois melhores segundos classificados (RULEBOOK.md, 4.1.3 e 4.4). Cada ronda tem 12 jogos em simultâneo, pelo que são precisos 12 servidores.
+Com 16 equipas, os grupos A a D têm quatro equipas cada e jogam em Round Robin BO1. Passam os dois primeiros de cada grupo. A1, A2… são posições provisórias no grupo, a substituir após o sorteio. Cada ronda tem 8 jogos em simultâneo, cada um numa sala FACEIT.
 
 **1.ª ronda — 18:00**
 
-| Jogo | Equipa A | Equipa B | Formato | Servidor |
+| Jogo | Equipa A | Equipa B | Formato | Sala FACEIT |
 |---|---|---|---|---|
-| Grupo A | A1 | A4 | BO1 | FEED A |
-| Grupo A | A2 | A3 | BO1 | FEED B |
-| Grupo B | B1 | B4 | BO1 | FEED C |
-| Grupo B | B2 | B3 | BO1 | FEED D |
-| Grupo C | C1 | C4 | BO1 | FEED E |
-| Grupo C | C2 | C3 | BO1 | FEED F |
-| Grupo D | D1 | D4 | BO1 | FEED G |
-| Grupo D | D2 | D3 | BO1 | FEED H |
-| Grupo E | E1 | E4 | BO1 | FEED I |
-| Grupo E | E2 | E3 | BO1 | FEED J |
-| Grupo F | F1 | F4 | BO1 | FEED K |
-| Grupo F | F2 | F3 | BO1 | FEED L |
+| Grupo A | A1 | A4 | BO1 | Sala 1 |
+| Grupo A | A2 | A3 | BO1 | Sala 2 |
+| Grupo B | B1 | B4 | BO1 | Sala 3 |
+| Grupo B | B2 | B3 | BO1 | Sala 4 |
+| Grupo C | C1 | C4 | BO1 | Sala 5 |
+| Grupo C | C2 | C3 | BO1 | Sala 6 |
+| Grupo D | D1 | D4 | BO1 | Sala 7 |
+| Grupo D | D2 | D3 | BO1 | Sala 8 |
 
 **2.ª ronda — 19:15**
 
-| Jogo | Equipa A | Equipa B | Formato | Servidor |
+| Jogo | Equipa A | Equipa B | Formato | Sala FACEIT |
 |---|---|---|---|---|
-| Grupo A | A1 | A3 | BO1 | FEED A |
-| Grupo A | A4 | A2 | BO1 | FEED B |
-| Grupo B | B1 | B3 | BO1 | FEED C |
-| Grupo B | B4 | B2 | BO1 | FEED D |
-| Grupo C | C1 | C3 | BO1 | FEED E |
-| Grupo C | C4 | C2 | BO1 | FEED F |
-| Grupo D | D1 | D3 | BO1 | FEED G |
-| Grupo D | D4 | D2 | BO1 | FEED H |
-| Grupo E | E1 | E3 | BO1 | FEED I |
-| Grupo E | E4 | E2 | BO1 | FEED J |
-| Grupo F | F1 | F3 | BO1 | FEED K |
-| Grupo F | F4 | F2 | BO1 | FEED L |
+| Grupo A | A1 | A3 | BO1 | Sala 1 |
+| Grupo A | A4 | A2 | BO1 | Sala 2 |
+| Grupo B | B1 | B3 | BO1 | Sala 3 |
+| Grupo B | B4 | B2 | BO1 | Sala 4 |
+| Grupo C | C1 | C3 | BO1 | Sala 5 |
+| Grupo C | C4 | C2 | BO1 | Sala 6 |
+| Grupo D | D1 | D3 | BO1 | Sala 7 |
+| Grupo D | D4 | D2 | BO1 | Sala 8 |
 
 **3.ª ronda — 20:30**
 
-| Jogo | Equipa A | Equipa B | Formato | Servidor |
+| Jogo | Equipa A | Equipa B | Formato | Sala FACEIT |
 |---|---|---|---|---|
-| Grupo A | A1 | A2 | BO1 | FEED A |
-| Grupo A | A3 | A4 | BO1 | FEED B |
-| Grupo B | B1 | B2 | BO1 | FEED C |
-| Grupo B | B3 | B4 | BO1 | FEED D |
-| Grupo C | C1 | C2 | BO1 | FEED E |
-| Grupo C | C3 | C4 | BO1 | FEED F |
-| Grupo D | D1 | D2 | BO1 | FEED G |
-| Grupo D | D3 | D4 | BO1 | FEED H |
-| Grupo E | E1 | E2 | BO1 | FEED I |
-| Grupo E | E3 | E4 | BO1 | FEED J |
-| Grupo F | F1 | F2 | BO1 | FEED K |
-| Grupo F | F3 | F4 | BO1 | FEED L |
+| Grupo A | A1 | A2 | BO1 | Sala 1 |
+| Grupo A | A3 | A4 | BO1 | Sala 2 |
+| Grupo B | B1 | B2 | BO1 | Sala 3 |
+| Grupo B | B3 | B4 | BO1 | Sala 4 |
+| Grupo C | C1 | C2 | BO1 | Sala 5 |
+| Grupo C | C3 | C4 | BO1 | Sala 6 |
+| Grupo D | D1 | D2 | BO1 | Sala 7 |
+| Grupo D | D3 | D4 | BO1 | Sala 8 |
+
+### Fase de Grupos — 24 equipas (6 grupos de 4, 12 salas FACEIT)
+
+Com 24 equipas, os grupos A a F têm quatro equipas cada. Passam os seis vencedores de grupo e os dois melhores segundos classificados (RULEBOOK.md, 4.1.3 e 4.4). Cada ronda tem 12 jogos em simultâneo, cada um numa sala FACEIT.
+
+**1.ª ronda — 18:00**
+
+| Jogo | Equipa A | Equipa B | Formato | Sala FACEIT |
+|---|---|---|---|---|
+| Grupo A | A1 | A4 | BO1 | Sala 1 |
+| Grupo A | A2 | A3 | BO1 | Sala 2 |
+| Grupo B | B1 | B4 | BO1 | Sala 3 |
+| Grupo B | B2 | B3 | BO1 | Sala 4 |
+| Grupo C | C1 | C4 | BO1 | Sala 5 |
+| Grupo C | C2 | C3 | BO1 | Sala 6 |
+| Grupo D | D1 | D4 | BO1 | Sala 7 |
+| Grupo D | D2 | D3 | BO1 | Sala 8 |
+| Grupo E | E1 | E4 | BO1 | Sala 9 |
+| Grupo E | E2 | E3 | BO1 | Sala 10 |
+| Grupo F | F1 | F4 | BO1 | Sala 11 |
+| Grupo F | F2 | F3 | BO1 | Sala 12 |
+
+**2.ª ronda — 19:15**
+
+| Jogo | Equipa A | Equipa B | Formato | Sala FACEIT |
+|---|---|---|---|---|
+| Grupo A | A1 | A3 | BO1 | Sala 1 |
+| Grupo A | A4 | A2 | BO1 | Sala 2 |
+| Grupo B | B1 | B3 | BO1 | Sala 3 |
+| Grupo B | B4 | B2 | BO1 | Sala 4 |
+| Grupo C | C1 | C3 | BO1 | Sala 5 |
+| Grupo C | C4 | C2 | BO1 | Sala 6 |
+| Grupo D | D1 | D3 | BO1 | Sala 7 |
+| Grupo D | D4 | D2 | BO1 | Sala 8 |
+| Grupo E | E1 | E3 | BO1 | Sala 9 |
+| Grupo E | E4 | E2 | BO1 | Sala 10 |
+| Grupo F | F1 | F3 | BO1 | Sala 11 |
+| Grupo F | F4 | F2 | BO1 | Sala 12 |
+
+**3.ª ronda — 20:30**
+
+| Jogo | Equipa A | Equipa B | Formato | Sala FACEIT |
+|---|---|---|---|---|
+| Grupo A | A1 | A2 | BO1 | Sala 1 |
+| Grupo A | A3 | A4 | BO1 | Sala 2 |
+| Grupo B | B1 | B2 | BO1 | Sala 3 |
+| Grupo B | B3 | B4 | BO1 | Sala 4 |
+| Grupo C | C1 | C2 | BO1 | Sala 5 |
+| Grupo C | C3 | C4 | BO1 | Sala 6 |
+| Grupo D | D1 | D2 | BO1 | Sala 7 |
+| Grupo D | D3 | D4 | BO1 | Sala 8 |
+| Grupo E | E1 | E2 | BO1 | Sala 9 |
+| Grupo E | E3 | E4 | BO1 | Sala 10 |
+| Grupo F | F1 | F2 | BO1 | Sala 11 |
+| Grupo F | F3 | F4 | BO1 | Sala 12 |
 
 ## Sexta-feira — 8 de janeiro de 2027
 
 **Início dos Playoffs — Quartos de Final (Online)**
 
-Os quartos de final decorrem em sequência, num único servidor. A disponibilidade de servidores, árbitros e transmissão terá de ser confirmada antes da publicação do calendário definitivo.
+Os quartos de final decorrem em sequência, em salas FACEIT. A disponibilidade de árbitros e transmissão terá de ser confirmada antes da publicação do calendário definitivo.
 
 | Jogo | 16 equipas | 24 equipas | Formato | Hora prevista |
 |---|---|---|---|---|
@@ -178,4 +178,4 @@ A Grande Final começa às 15:00. A Organização comunicará diretamente aos fi
 
 ## Publicação do calendário definitivo
 
-O calendário final incluirá grupos, emparelhamentos, identificadores dos jogos, horários, servidores e instruções de check-in. Será publicado nos canais oficiais após o encerramento das inscrições e a validação do número de equipas.
+O calendário final incluirá grupos, emparelhamentos, identificadores dos jogos, horários, salas FACEIT e instruções de check-in. Será publicado nos canais oficiais após o encerramento das inscrições e a validação do número de equipas.

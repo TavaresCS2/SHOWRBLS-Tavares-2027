@@ -118,9 +118,13 @@ No formato de 24 equipas, os seis grupos têm quatro equipas, pelo que a compara
 
 ## 6. Servidores, configurações e mapas
 
-6.1. Os jogos serão disputados nos servidores e plataformas indicados pela Organização. As equipas deverão utilizar apenas os servidores oficiais atribuídos.
+6.1. Os jogos da fase online (fase de grupos, quartos de final e meias-finais) serão disputados na plataforma FACEIT, em salas de jogo (match rooms) criadas para o Torneio, e a Grande Final em servidores da Organização no local. As equipas deverão utilizar apenas as salas e servidores oficiais atribuídos.
 
-6.2. A configuração de jogo será a configuração competitiva oficial de Counter-Strike 2 disponibilizada pela Organização, incluindo regras de overtime. A Administração publicará os parâmetros específicos do servidor antes do evento. Em caso de conflito, prevalecem as configurações anunciadas para o Torneio e as regras aplicáveis do jogo.
+6.1.1. Cada jogador deverá ter uma conta FACEIT ligada à sua conta Steam e cumprir os termos e as regras de jogo limpo da FACEIT, incluindo o uso do cliente anti-cheat exigido pela plataforma. O perfil FACEIT de cada jogador deve constar da inscrição.
+
+6.1.2. As decisões da FACEIT sobre contas e violações de jogo limpo aplicam-se ao Torneio, sem prejuízo do disposto no capítulo 10.
+
+6.2. A configuração de jogo será a configuração competitiva oficial de Counter-Strike 2 disponibilizada pela Organização, incluindo regras de overtime. A Administração publicará os parâmetros específicos das salas FACEIT e do servidor da final antes do evento. Em caso de conflito, prevalecem as configurações anunciadas para o Torneio e as regras aplicáveis do jogo.
 
 6.3. A utilização de skins de agentes ou de qualquer elemento cosmético que comprometa a clareza competitiva poderá ser proibida pela Administração. Se for anunciada uma proibição, todos os jogadores deverão cumpri-la.
 

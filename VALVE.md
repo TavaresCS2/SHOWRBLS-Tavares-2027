@@ -15,6 +15,7 @@ Este documento resume as precauções da Organização relativamente às regras 
 - **Equipas:** mínimo de 16; máximo de 24
 - **Inscrição:** 50 € por equipa
 - **Prizepool:** 1000 € com 24 equipas (1.º 700 €, 2.º 300 €) e 700 € com 16 equipas (1.º 500 €, 2.º 200 €), conforme o `RULEBOOK.md`, 14.4
+- **Plataforma da fase online:** FACEIT; a Grande Final decorre em servidores locais
 - **Estatuto VRS:** não confirmado; até confirmação da Valve e da HLTV o evento é tratado como não VRS (Unranked)
 
 ## 2. Elegibilidade VRS

@@ -7,7 +7,7 @@
 **Counter-Strike 2 | Fase de Grupos e Playoffs Online | Grande Final LAN**
 
 - **Datas:** 7 a 10 de janeiro de 2027
-- **Fase online:** 7 a 9 de janeiro de 2027
+- **Fase online:** 7 a 9 de janeiro de 2027, na plataforma FACEIT
 - **Grande Final LAN:** 10 de janeiro de 2027
 - **Local da final:** EXSAD Gaming Lounge, Barcelos, Portugal
 - **Capacidade:** 16 a 24 equipas confirmadas
