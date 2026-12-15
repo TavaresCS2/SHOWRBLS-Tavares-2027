@@ -12,7 +12,7 @@ O calendário abaixo é uma estrutura operacional proposta. Os horários definit
 
 | Data | Fase | Formato | Local |
 |---|---|---|---|
-| Quinta-feira, 7 de janeiro | Fase de Grupos (10:00 a 16:30) | Round Robin BO1 | Online |
+| Quinta-feira, 7 de janeiro | Fase de Grupos (18:00 a 00:30 de 8 de janeiro) | Round Robin BO1 | Online |
 | Sexta-feira, 8 de janeiro | Início dos Playoffs — Quartos de Final (11:00, 14:00, 17:30, 20:30) | BO3 | Online |
 | Sábado, 9 de janeiro | Meias-Finais (15:00, 18:30) | BO3 | Online |
 | Domingo, 10 de janeiro | Grande Final (15:00) | BO3 | EXSAD Gaming Lounge, Barcelos, Portugal |
@@ -21,19 +21,19 @@ O calendário abaixo é uma estrutura operacional proposta. Os horários definit
 
 **Fase de Grupos (Online)**
 
-- 09:00 — Abertura do check-in e confirmação de disponibilidade.
-- 09:30 — Verificação de servidores e briefing de capitães.
-- 10:00 — Início previsto dos primeiros jogos.
+- 17:00 — Abertura do check-in e confirmação de disponibilidade.
+- 17:30 — Verificação de servidores e briefing de capitães.
+- 18:00 — Início previsto dos primeiros jogos.
 - Restantes rondas — de acordo com o calendário individual de cada grupo.
 - Após a conclusão — Validação dos resultados, resolução de empates e publicação da classificação final e das oito equipas apuradas (16 ou 24 equipas inscritas).
 
-Horas dos jogos BO1: 10:00, 11:15, 12:30, 14:00, 15:15 e 16:30. A Organização realiza jogos em simultâneo em servidores diferentes, pelo que cada equipa joga apenas numa janela por ronda.
+Horas dos jogos BO1: 18:00, 19:15, 20:30, 22:00, 23:15 e 00:30 (8 de janeiro). A Organização realiza jogos em simultâneo em servidores diferentes, pelo que cada equipa joga apenas numa janela por ronda.
 
 ### Fase de Grupos — 16 equipas (4 grupos de 4, 4 servidores)
 
 Com 16 equipas, os grupos A a D têm quatro equipas cada e jogam em Round Robin BO1. Passam os dois primeiros de cada grupo. A1, A2… são posições provisórias no grupo, a substituir após o sorteio.
 
-**1.ª ronda — 10:00**
+**1.ª ronda — 18:00**
 
 | Jogo | Equipa A | Equipa B | Formato | Servidor |
 |---|---|---|---|---|
@@ -42,7 +42,7 @@ Com 16 equipas, os grupos A a D têm quatro equipas cada e jogam em Round Robin 
 | Grupo B | B1 | B4 | BO1 | FEED C |
 | Grupo B | B2 | B3 | BO1 | FEED D |
 
-**1.ª ronda — 11:15**
+**1.ª ronda — 19:15**
 
 | Jogo | Equipa A | Equipa B | Formato | Servidor |
 |---|---|---|---|---|
@@ -51,7 +51,7 @@ Com 16 equipas, os grupos A a D têm quatro equipas cada e jogam em Round Robin 
 | Grupo D | D1 | D4 | BO1 | FEED C |
 | Grupo D | D2 | D3 | BO1 | FEED D |
 
-**2.ª ronda — 12:30**
+**2.ª ronda — 20:30**
 
 | Jogo | Equipa A | Equipa B | Formato | Servidor |
 |---|---|---|---|---|
@@ -60,7 +60,7 @@ Com 16 equipas, os grupos A a D têm quatro equipas cada e jogam em Round Robin 
 | Grupo B | B1 | B3 | BO1 | FEED C |
 | Grupo B | B4 | B2 | BO1 | FEED D |
 
-**2.ª ronda — 14:00**
+**2.ª ronda — 22:00**
 
 | Jogo | Equipa A | Equipa B | Formato | Servidor |
 |---|---|---|---|---|
@@ -69,7 +69,7 @@ Com 16 equipas, os grupos A a D têm quatro equipas cada e jogam em Round Robin 
 | Grupo D | D1 | D3 | BO1 | FEED C |
 | Grupo D | D4 | D2 | BO1 | FEED D |
 
-**3.ª ronda — 15:15**
+**3.ª ronda — 23:15**
 
 | Jogo | Equipa A | Equipa B | Formato | Servidor |
 |---|---|---|---|---|
@@ -78,7 +78,7 @@ Com 16 equipas, os grupos A a D têm quatro equipas cada e jogam em Round Robin 
 | Grupo B | B1 | B2 | BO1 | FEED C |
 | Grupo B | B3 | B4 | BO1 | FEED D |
 
-**3.ª ronda — 16:30**
+**3.ª ronda — 00:30 (8 de janeiro)**
 
 | Jogo | Equipa A | Equipa B | Formato | Servidor |
 |---|---|---|---|---|
@@ -91,7 +91,7 @@ Com 16 equipas, os grupos A a D têm quatro equipas cada e jogam em Round Robin 
 
 Com 24 equipas, os grupos A a F têm quatro equipas cada. Passam os seis vencedores de grupo e os dois melhores segundos classificados (RULEBOOK.md, 4.1.3 e 4.4). Com este formato são precisos 6 servidores em simultâneo.
 
-**1.ª ronda — 10:00**
+**1.ª ronda — 18:00**
 
 | Jogo | Equipa A | Equipa B | Formato | Servidor |
 |---|---|---|---|---|
@@ -102,7 +102,7 @@ Com 24 equipas, os grupos A a F têm quatro equipas cada. Passam os seis vencedo
 | Grupo C | C1 | C4 | BO1 | FEED E |
 | Grupo C | C2 | C3 | BO1 | FEED F |
 
-**1.ª ronda — 11:15**
+**1.ª ronda — 19:15**
 
 | Jogo | Equipa A | Equipa B | Formato | Servidor |
 |---|---|---|---|---|
@@ -113,7 +113,7 @@ Com 24 equipas, os grupos A a F têm quatro equipas cada. Passam os seis vencedo
 | Grupo F | F1 | F4 | BO1 | FEED E |
 | Grupo F | F2 | F3 | BO1 | FEED F |
 
-**2.ª ronda — 12:30**
+**2.ª ronda — 20:30**
 
 | Jogo | Equipa A | Equipa B | Formato | Servidor |
 |---|---|---|---|---|
@@ -124,7 +124,7 @@ Com 24 equipas, os grupos A a F têm quatro equipas cada. Passam os seis vencedo
 | Grupo C | C1 | C3 | BO1 | FEED E |
 | Grupo C | C4 | C2 | BO1 | FEED F |
 
-**2.ª ronda — 14:00**
+**2.ª ronda — 22:00**
 
 | Jogo | Equipa A | Equipa B | Formato | Servidor |
 |---|---|---|---|---|
@@ -135,7 +135,7 @@ Com 24 equipas, os grupos A a F têm quatro equipas cada. Passam os seis vencedo
 | Grupo F | F1 | F3 | BO1 | FEED E |
 | Grupo F | F4 | F2 | BO1 | FEED F |
 
-**3.ª ronda — 15:15**
+**3.ª ronda — 23:15**
 
 | Jogo | Equipa A | Equipa B | Formato | Servidor |
 |---|---|---|---|---|
@@ -146,7 +146,7 @@ Com 24 equipas, os grupos A a F têm quatro equipas cada. Passam os seis vencedo
 | Grupo C | C1 | C2 | BO1 | FEED E |
 | Grupo C | C3 | C4 | BO1 | FEED F |
 
-**3.ª ronda — 16:30**
+**3.ª ronda — 00:30 (8 de janeiro)**
 
 | Jogo | Equipa A | Equipa B | Formato | Servidor |
 |---|---|---|---|---|
