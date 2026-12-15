@@ -15,7 +15,7 @@ O calendário abaixo é uma estrutura operacional proposta. Os horários definit
 | Quinta-feira, 7 de janeiro | Fase de Grupos (19:15, 20:30 e 21:45) | Round Robin BO1 | Online |
 | Sexta-feira, 8 de janeiro | Início dos Playoffs — Quartos de Final (19:30 e 22:45) | BO3 | Online |
 | Sábado, 9 de janeiro | Meias-Finais (16:00 e 19:00) | BO3 | Online |
-| Domingo, 10 de janeiro | Grande Final (15:00) | BO3 | EXSAD Gaming Lounge, Barcelos, Portugal |
+| Domingo, 10 de janeiro | Grande Final (16:00) | BO3 | EXSAD Gaming Lounge, Barcelos, Portugal |
 
 ## Quinta-feira — 7 de janeiro de 2027
 
@@ -162,10 +162,10 @@ Se não houver capacidade para os jogos nestes horários, a Organização terá 
 | Chegada e acreditação dos finalistas | A confirmar |
 | Verificação de equipamento e teste de servidor | A confirmar |
 | Briefing técnico e competitivo | A confirmar |
-| Grande Final BO3 (Vencedor MF1 vs Vencedor MF2) | 15:00 |
+| Grande Final BO3 (Vencedor MF1 vs Vencedor MF2) | 16:00 |
 | Cerimónia e entrega do troféu | Após o jogo |
 
-A Grande Final começa às 15:00. A Organização comunicará diretamente aos finalistas a hora obrigatória de chegada, a lista de equipamento e as regras de acesso ao recinto.
+A Grande Final começa às 16:00. A Organização comunicará diretamente aos finalistas a hora obrigatória de chegada, a lista de equipamento e as regras de acesso ao recinto.
 
 ## Regras de presença e pontualidade
 
