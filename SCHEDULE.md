@@ -12,7 +12,7 @@ O calendário abaixo é uma estrutura operacional proposta. Os horários definit
 
 | Data | Fase | Formato | Local |
 |---|---|---|---|
-| Quinta-feira, 7 de janeiro | Fase de Grupos (18:00, 19:15 e 20:30) | Round Robin BO1 | Online |
+| Quinta-feira, 7 de janeiro | Fase de Grupos (19:15, 20:30 e 21:45) | Round Robin BO1 | Online |
 | Sexta-feira, 8 de janeiro | Início dos Playoffs — Quartos de Final (11:00, 14:00, 17:30, 20:30) | BO3 | Online |
 | Sábado, 9 de janeiro | Meias-Finais (15:00, 18:30) | BO3 | Online |
 | Domingo, 10 de janeiro | Grande Final (15:00) | BO3 | EXSAD Gaming Lounge, Barcelos, Portugal |
@@ -21,19 +21,19 @@ O calendário abaixo é uma estrutura operacional proposta. Os horários definit
 
 **Fase de Grupos (Online)**
 
-- 17:00 — Abertura do check-in e confirmação de disponibilidade.
-- 17:30 — Verificação das contas FACEIT e briefing de capitães.
-- 18:00 — Início previsto dos primeiros jogos.
-- 19:15 e 20:30 — 2.ª e 3.ª rondas.
+- 18:15 — Abertura do check-in e confirmação de disponibilidade.
+- 18:45 — Verificação das contas FACEIT e briefing de capitães.
+- 19:15 — Início previsto dos primeiros jogos.
+- 20:30 e 21:45 — 2.ª e 3.ª rondas.
 - Após a conclusão — Validação dos resultados, resolução de empates e publicação da classificação final e das oito equipas apuradas (16 ou 24 equipas inscritas).
 
-Horas dos jogos BO1: 18:00 (1.ª ronda), 19:15 (2.ª ronda) e 20:30 (3.ª ronda). Todos os jogos de cada ronda decorrem em simultâneo, em salas FACEIT diferentes. A fase de grupos termina por volta das 21:45.
+Horas dos jogos BO1: 19:15 (1.ª ronda), 20:30 (2.ª ronda) e 21:45 (3.ª ronda). Todos os jogos de cada ronda decorrem em simultâneo, em salas FACEIT diferentes. A fase de grupos termina por volta das 23:00.
 
 ### Fase de Grupos — 16 equipas (4 grupos de 4, 8 salas FACEIT)
 
 Com 16 equipas, os grupos A a D têm quatro equipas cada e jogam em Round Robin BO1. Passam os dois primeiros de cada grupo. A1, A2… são posições provisórias no grupo, a substituir após o sorteio. Cada ronda tem 8 jogos em simultâneo, cada um numa sala FACEIT.
 
-**1.ª ronda — 18:00**
+**1.ª ronda — 19:15**
 
 | Jogo | Equipa A | Equipa B | Formato | Sala FACEIT |
 |---|---|---|---|---|
@@ -46,7 +46,7 @@ Com 16 equipas, os grupos A a D têm quatro equipas cada e jogam em Round Robin 
 | Grupo D | D1 | D4 | BO1 | Sala 7 |
 | Grupo D | D2 | D3 | BO1 | Sala 8 |
 
-**2.ª ronda — 19:15**
+**2.ª ronda — 20:30**
 
 | Jogo | Equipa A | Equipa B | Formato | Sala FACEIT |
 |---|---|---|---|---|
@@ -59,7 +59,7 @@ Com 16 equipas, os grupos A a D têm quatro equipas cada e jogam em Round Robin 
 | Grupo D | D1 | D3 | BO1 | Sala 7 |
 | Grupo D | D4 | D2 | BO1 | Sala 8 |
 
-**3.ª ronda — 20:30**
+**3.ª ronda — 21:45**
 
 | Jogo | Equipa A | Equipa B | Formato | Sala FACEIT |
 |---|---|---|---|---|
@@ -76,7 +76,7 @@ Com 16 equipas, os grupos A a D têm quatro equipas cada e jogam em Round Robin 
 
 Com 24 equipas, os grupos A a F têm quatro equipas cada. Passam os seis vencedores de grupo e os dois melhores segundos classificados (RULEBOOK.md, 4.1.3 e 4.4). Cada ronda tem 12 jogos em simultâneo, cada um numa sala FACEIT.
 
-**1.ª ronda — 18:00**
+**1.ª ronda — 19:15**
 
 | Jogo | Equipa A | Equipa B | Formato | Sala FACEIT |
 |---|---|---|---|---|
@@ -93,7 +93,7 @@ Com 24 equipas, os grupos A a F têm quatro equipas cada. Passam os seis vencedo
 | Grupo F | F1 | F4 | BO1 | Sala 11 |
 | Grupo F | F2 | F3 | BO1 | Sala 12 |
 
-**2.ª ronda — 19:15**
+**2.ª ronda — 20:30**
 
 | Jogo | Equipa A | Equipa B | Formato | Sala FACEIT |
 |---|---|---|---|---|
@@ -110,7 +110,7 @@ Com 24 equipas, os grupos A a F têm quatro equipas cada. Passam os seis vencedo
 | Grupo F | F1 | F3 | BO1 | Sala 11 |
 | Grupo F | F4 | F2 | BO1 | Sala 12 |
 
-**3.ª ronda — 20:30**
+**3.ª ronda — 21:45**
 
 | Jogo | Equipa A | Equipa B | Formato | Sala FACEIT |
 |---|---|---|---|---|
