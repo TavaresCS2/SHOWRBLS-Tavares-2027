@@ -13,7 +13,7 @@ O calendário abaixo é uma estrutura operacional proposta. Os horários definit
 | Data | Fase | Formato | Local |
 |---|---|---|---|
 | Quinta-feira, 7 de janeiro | Fase de Grupos (19:15, 20:30 e 21:45) | Round Robin BO1 | Online |
-| Sexta-feira, 8 de janeiro | Início dos Playoffs — Quartos de Final (11:00, 14:00, 17:30, 20:30) | BO3 | Online |
+| Sexta-feira, 8 de janeiro | Início dos Playoffs — Quartos de Final (19:30 e 22:45) | BO3 | Online |
 | Sábado, 9 de janeiro | Meias-Finais (15:00, 18:30) | BO3 | Online |
 | Domingo, 10 de janeiro | Grande Final (15:00) | BO3 | EXSAD Gaming Lounge, Barcelos, Portugal |
 
@@ -131,14 +131,14 @@ Com 24 equipas, os grupos A a F têm quatro equipas cada. Passam os seis vencedo
 
 **Início dos Playoffs — Quartos de Final (Online)**
 
-Os quartos de final decorrem em sequência, em salas FACEIT. A disponibilidade de árbitros e transmissão terá de ser confirmada antes da publicação do calendário definitivo.
+Os quartos de final decorrem em duas janelas, com dois jogos simultâneos em cada uma, em salas FACEIT. A disponibilidade de árbitros e transmissão terá de ser confirmada antes da publicação do calendário definitivo.
 
 | Jogo | 16 equipas | 24 equipas | Formato | Hora prevista |
 |---|---|---|---|---|
-| Quarto de Final 1 | A1 vs B2 | Seed 1 vs Seed 8 | BO3 | 11:00 |
-| Quarto de Final 2 | C1 vs D2 | Seed 4 vs Seed 5 | BO3 | 14:00 |
-| Quarto de Final 3 | B1 vs A2 | Seed 2 vs Seed 7 | BO3 | 17:30 |
-| Quarto de Final 4 | D1 vs C2 | Seed 3 vs Seed 6 | BO3 | 20:30 |
+| Quarto de Final 1 | A1 vs B2 | Seed 1 vs Seed 8 | BO3 | 19:30 |
+| Quarto de Final 2 | C1 vs D2 | Seed 4 vs Seed 5 | BO3 | 19:30 |
+| Quarto de Final 3 | B1 vs A2 | Seed 2 vs Seed 7 | BO3 | 22:45 |
+| Quarto de Final 4 | D1 vs C2 | Seed 3 vs Seed 6 | BO3 | 22:45 |
 
 Com 24 equipas, os seeds 1 a 6 são os vencedores de grupo, ordenados pela fase de grupos, e os seeds 7 e 8 são os dois melhores segundos. Os emparelhamentos finais são publicados pela Organização (RULEBOOK.md, 4.5.3).
 
